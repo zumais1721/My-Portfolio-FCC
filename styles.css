@@ -1,0 +1,77 @@
+ /* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+#navbar {
+  position: fixed;       /* always at top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #333;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  z-index: 1000;
+}
+
+#navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Welcome section */
+#welcome-section {
+  height: 100vh;          /* full viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+/* Projects section */
+#projects-section {
+  padding: 100px 20px;    /* padding to avoid overlap with navbar */
+  background: #fafafa;
+}
+
+.project-tile {
+  margin: 15px 0;
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.project-tile a {
+  color: #333;
+  font-weight: bold;
+}
+
+/* Contact section */
+#contact {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+#profile-link {
+  color: #0077cc;
+  font-weight: bold;
+}
+
+/* ✅ Media Query */
+@media only screen and (max-width: 600px) {
+  #navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
